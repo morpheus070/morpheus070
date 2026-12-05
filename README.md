@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/IMG_2645.jpg" alt="Collage" width="600">
+  <img src="assets/StillLifeWithASkull.jpg" alt="Collage" width="600">
 </p>
